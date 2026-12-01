@@ -1,13 +1,7 @@
 {
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "unicorn", "import", "oxc"],
   "rules": {
-    "typescript": "warn",
-    "unicorn": "warn",
-    "import": "warn",
-    "jsdoc": "off",
-    "jsx-a11y": "off",
-    "nextjs": "off",
-    "react": "off",
-    "react-hooks": "off",
     "typescript/array-type": [
       "error",
       {
